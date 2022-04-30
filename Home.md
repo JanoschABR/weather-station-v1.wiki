@@ -1,5 +1,6 @@
 Welcome to the Wiki!
 
+> Please keep in mind that, even though I tried my best to make this Wiki as accurate as possible, I might've still missed something. Feel free to submit an issue if you find something that doesn't work as expected.
 
 ## Pages
 * How to build it: [Components and Wiring](Components-&-Wiring)
