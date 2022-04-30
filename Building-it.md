@@ -10,7 +10,7 @@ This page will describe how to build your own weather station using my design.
 ![Circuit Diagram](https://github.com/JanoschABR/weather-station-v1/blob/91200575b438c1c7c5c914d66fdd9ffe91852669/assets/circuit.png)
 
 ## Firmware
-> Make sure you select the `Generic ESP8266 Module` board configuration before uploading.
+> Make sure you select the `Generic ESP8266 Module` board configuration.
 
 Before uploading the firmware, you need to make sure the data is actually sent to your server.
 This server can be in your local network, though then you need to make sure the IP Address doesn't change.
