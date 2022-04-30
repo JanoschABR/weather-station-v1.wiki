@@ -7,7 +7,7 @@ This page will describe how to build your own weather station using my design.
  - 5v power supply
 
 ## Circuit
-![Circuit Diagram](https://github.com/JanoschABR/weather-station-v1/blob/516e9ca04220440759983a5184772fdef1121ab9/assets/circuit.png)
+![Circuit Diagram](https://github.com/JanoschABR/weather-station-v1/blob/91200575b438c1c7c5c914d66fdd9ffe91852669/assets/circuit.png)
 
 ## Firmware
 The firmware works out of the box, you can just download it and flash it.
