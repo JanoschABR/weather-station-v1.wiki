@@ -5,6 +5,7 @@ This page will describe how to build your own weather station using my design.
  - DHT based temperature and humidity sensor, such as the DHT21
  - An LED (Must be 3.3v tolerant)
  - 5v power supply
+> Note: If you do not use a DHT21, you need to change it to the correct type in the code.
 
 ## Circuit
 ![Circuit Diagram](https://github.com/JanoschABR/weather-station-v1/blob/91200575b438c1c7c5c914d66fdd9ffe91852669/assets/circuit.png)
