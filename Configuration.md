@@ -2,13 +2,15 @@ This page will describe how to configure the weather station after you've built 
 
 ## Serial Connection
 The station is set to use a baud rate of `74880`.
-After connecting to it using Serial you will be able to see a log of messages telling you what's going on.
-If any errors occur they will also show up in the Serial monitor.
+After connecting to it using Serial you will be able to see a log of messages telling you what's going on.  
+
+If any errors occur the status LED will blink ***slowly***.
+![Status LED when an error occurs](https://github.com/JanoschABR/weather-station-v1/blob/f16e1d81e4a19643ec5f4c584a331f3971822cc4/assets/error.gif)
 
 ## Entering configuration mode
 During startup the status LED will blink. While it is blinking, you can press the FLASH button to enter configuration mode.
 
-![enter image description here](https://github.com/JanoschABR/weather-station-v1/blob/91200575b438c1c7c5c914d66fdd9ffe91852669/assets/startup.gif)
+![Status LED during startup](https://github.com/JanoschABR/weather-station-v1/blob/91200575b438c1c7c5c914d66fdd9ffe91852669/assets/startup.gif)
 
 ## Configuration options
 When you have entered configuration mode, a small "menu" will show you all configuration options:
