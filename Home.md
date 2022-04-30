@@ -1,4 +1,4 @@
 Welcome to the Wiki!
 
-* [Building it](Building-it)
+* [Components-&-Wiring](Components-&-Wiring)
 * [Configuration](Configuration)
