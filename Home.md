@@ -1,4 +1,7 @@
 Welcome to the Wiki!
 
-* [Components and Wiring](Components-&-Wiring)
-* [Configuration](Configuration)
+
+## Pages
+* How to build it: [Components and Wiring](Components-&-Wiring)
+* How to configure it after you've built it: [Configuration](Configuration)
+* How to handle the data: [Protocol](Protocol)
