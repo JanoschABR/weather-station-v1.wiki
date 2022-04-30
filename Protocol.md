@@ -4,7 +4,7 @@ This page will describe how the data that is sent by the weather station is stru
 All the data sent from the weather station is XML.  
 The data is sent to the server using HTTP POST requests.
 
-Have a look at [Components and Wiring # firmware](Components-&-Wiring#firmware) for info on how to change the server.  
+Have a look at [Components and Wiring](Components-&-Wiring#firmware) for info on how to change the server.  
 You can find an example server in the [weather-station-example-server](https://github.com/JanoschABR/weather-station-example-server) repository.
 
 ## Structure
