@@ -19,3 +19,6 @@ To change it, simply replace the value of `server`:
 ```cpp
 const char* server = "999.999.999.999";
 ```
+
+> Assuming the `server` is `example.org`, the data will be sent to `http://example.org:16415/put`  
+> You can change this in the `send_to_server` method if you need to.
