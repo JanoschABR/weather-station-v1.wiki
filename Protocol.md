@@ -1,4 +1,4 @@
-This page will describe how to configure the weather station after you've built it.
+This page will describe how the data that is sent by the weather station is structured.
 
 ## Format
 All the data sent from the weather station is XML.  
