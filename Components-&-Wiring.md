@@ -1,7 +1,7 @@
 This page will describe how to build your own weather station using my design.
 
 ## Components
- - ESP8266 based Microcontroller, such as a NodeMCU
+ - ESP8266 based Microcontroller, such as the NodeMCU
  - DHT based temperature and humidity sensor, such as the DHT21
  - An LED (Must be 3.3v tolerant)
  - 5v power supply
