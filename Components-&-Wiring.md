@@ -16,7 +16,7 @@ This page will describe how to build your own weather station using my design.
 Before uploading the firmware, you need to make sure the data is actually sent to your server.
 This server can be in your local network, though then you need to make sure the IP Address doesn't change.
 
-To change it, simply replace the value of `server`:
+To change it, simply replace the value of [`server`](https://github.com/JanoschABR/weather-station-v1/blob/0c184d59b0bb801ab3f2f3a30e58a5236c3d7a91/firmware.ino#L55):
 ```cpp
 const char* server = "999.999.999.999";
 ```
