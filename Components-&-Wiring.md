@@ -22,4 +22,4 @@ const char* server = "999.999.999.999";
 ```
 
 > Assuming the `server` is `example.org`, the data will be sent to `http://example.org:16415/put`  
-> You can change this in the [send_to_server](https://github.com/JanoschABR/weather-station-v1/blob/0c184d59b0bb801ab3f2f3a30e58a5236c3d7a91/firmware.ino#L300) method if you need to.
+> You can change this in the [`send_to_server`](https://github.com/JanoschABR/weather-station-v1/blob/0c184d59b0bb801ab3f2f3a30e58a5236c3d7a91/firmware.ino#L300) method if you need to.
