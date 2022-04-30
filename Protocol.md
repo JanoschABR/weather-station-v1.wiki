@@ -9,7 +9,8 @@ You can find an example server in the [weather-station-example-server](https://g
 
 ## Structure
 The XML data will contain a root tag named `data`.  
-This tag contains a `scheme` and `version` parameter.
+This tag contains a `scheme` and `version` parameter.  
+The default `scheme` is `weather-station-v1`.
 > If you change the way the XML is structured you should change the `scheme` and `version` accordingly.
 
 Inside the `data` tag is a `report` tag. My idea behind the `report` tag was that you could have multiple reports of different types in the same `data` tag. As of right now the data sent by the weather station will only have one `report` tag.  
