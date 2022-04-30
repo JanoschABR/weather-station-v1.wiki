@@ -4,7 +4,7 @@ This page will describe how to configure the weather station after you've built 
 All the data sent from the weather station is XML.  
 The data is sent to the server using HTTP POST requests.
 
-## What the XML means
+## Structure
 The XML data will contain a root tag named `data`.  
 This tag contains a `scheme` and `version` parameter.
 > If you change the way the XML is structured you should change the `scheme` and `version` accordingly.
